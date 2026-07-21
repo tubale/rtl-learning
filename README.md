@@ -43,8 +43,7 @@ Each design is implemented from scratch, verified with custom Verilog testbenche
 11. UART Receiver
 12. FIFO Buffer
 13. Register File
-14. Single-Cycle RISC-V Processor
-15. Five-Stage Pipelined RISC-V Processor
+
 
 ---
 
